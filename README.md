@@ -1,2 +1,5 @@
-# This is just a private repo for collecting demo data sets with their respective links
-Not much to see here.
+# Demo data
+
+Just a collection of data from various demo datasets and training courses, with links to their respective sources.
+
+Nothing interesting here. Please move on.
